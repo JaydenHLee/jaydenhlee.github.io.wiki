@@ -28,7 +28,7 @@ printf("c = %d", c); // It will print -127
 
 # Initialization
 
-https://herbsutter.com/2013/05/09/gotw-1-solution/
+>https://herbsutter.com/2013/05/09/gotw-1-solution/
 https://akrzemi1.wordpress.com/2013/06/05/intuitive-interface-part-i/
 
 From C++11 we can initialize as follows:
