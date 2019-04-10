@@ -38,6 +38,16 @@ From C++11 we can initialize as follows:
 int n1 = 20;
 int n2 = { 20 };
 int n3{ 20 };
-int n4 = { }; // n4 becomes 0
-int n5{ }; // n5 becomes 0
+int n4( 20 );
+int n5 = { }; // n5 becomes 0
+int n6{ }; // n6 becomes 0
+```
+
+Both n3 and n4 are direct initialization.
+First, n3 is unambiguous and avoids the vexing parse.
+n4 can be a function declaration, whereas n3 is never a function declaration.
+Second, n3 is safer because it does not allow narrowing (a.k.a. "lossy") conversions
+```
+int i1( 12.345 ); // OK: toss .345, i1 becomes 12
+int i2{ 12.345 }; // Error: would be lossy implicit narrowing
 ```
