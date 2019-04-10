@@ -1,4 +1,4 @@
-Integer
+# Integer
 
 | Type  | Size | Value |
 | ---- | ---- | ---- |
@@ -7,7 +7,7 @@ Integer
 | short int  | 2 bytes  | -32,768 ~ 32,767 |
 | unsigned short int | 2 bytes | 0 ~ 65,535 |
 
-Character
+# Character
 
 | Type  | Size | Value |
 | ---- | ---- | ---- |
@@ -19,16 +19,14 @@ char c = 129; // 10000001 It is 2's compliment of 127
 printf("c = %d", c); // It will print -127
 ```
 
-wchar_t 
-
-Floating point
+# Floating point
 
 | Type  | Size | Value |
 | ---- | ---- | ---- |
 | float | 4 bytes | 1.2e-38 ~ 3.4e38 |
 | double | 8 bytes | 2.2e-308 ~ 1.8e308 |
 
-Initialization
+# Initialization
 
 https://herbsutter.com/2013/05/09/gotw-1-solution/
 https://akrzemi1.wordpress.com/2013/06/05/intuitive-interface-part-i/
