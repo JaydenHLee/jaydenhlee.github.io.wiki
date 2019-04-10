@@ -13,3 +13,5 @@ Character
 | ---- | ---- | ---- |
 | char | 1 byte | -128 ~ 127 (256 character values) |
 
+'''char c = 129; // 10000001 It is 2's compliment of 127
+'''printf("c = %d", c); // It will print -127
