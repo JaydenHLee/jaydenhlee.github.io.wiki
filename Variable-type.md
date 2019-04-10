@@ -1,4 +1,5 @@
 Integer
+
 | Type  | Size | Value |
 | ---- | ---- | ---- |
 | int | 4 bytes | -2,147,483,648 ~ 2,147,483,647 |
@@ -7,9 +8,8 @@ Integer
 | unsigned short int | 2 bytes | 0 ~ 65,535 |
 
 Character
+
 | Type  | Size | Value |
 | ---- | ---- | ---- |
 | char | 1 byte | -128 ~ 127 (256 character values) |
 
-char c = 129; // 10000001 It is 2's compliment of 127
-printf("c = %d", c); // It will print -127
