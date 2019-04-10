@@ -19,6 +19,7 @@ printf("c = %d", c); // It will print -127
 ```
 
 Floating point
+
 | Type  | Size | Value |
 | ---- | ---- | ---- |
 | float | 4 bytes | 1.2e-38 ~ 3.4e38 |
