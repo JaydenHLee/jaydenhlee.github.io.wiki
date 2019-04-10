@@ -17,3 +17,9 @@ Character
 char c = 129; // 10000001 It is 2's compliment of 127
 printf("c = %d", c); // It will print -127
 ```
+
+Floating point
+| Type  | Size | Value |
+| ---- | ---- | ---- |
+| float | 4 bytes | 1.2e-38 ~ 3.4e38 |
+| double | 8 bytes | 2.2e-308 ~ 1.8e308 |
