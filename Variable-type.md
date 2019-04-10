@@ -12,11 +12,14 @@ Character
 | Type  | Size | Value |
 | ---- | ---- | ---- |
 | char | 1 byte | -128 ~ 127 (256 character values) |
+| wchar_t | 2 bytes | for Unicode |
 
 ```
 char c = 129; // 10000001 It is 2's compliment of 127
 printf("c = %d", c); // It will print -127
 ```
+
+wchar_t 
 
 Floating point
 
@@ -24,3 +27,8 @@ Floating point
 | ---- | ---- | ---- |
 | float | 4 bytes | 1.2e-38 ~ 3.4e38 |
 | double | 8 bytes | 2.2e-308 ~ 1.8e308 |
+
+Initialization
+
+https://herbsutter.com/2013/05/09/gotw-1-solution/
+https://akrzemi1.wordpress.com/2013/06/05/intuitive-interface-part-i/
