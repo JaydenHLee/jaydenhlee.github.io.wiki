@@ -32,3 +32,12 @@ Initialization
 
 https://herbsutter.com/2013/05/09/gotw-1-solution/
 https://akrzemi1.wordpress.com/2013/06/05/intuitive-interface-part-i/
+
+From C++11 we can initialize as follows:
+```
+int n1 = 20;
+int n2 = { 20 };
+int n3{ 20 };
+int n4 = { }; // n4 becomes 0
+int n5{ }; // n5 becomes 0
+```
