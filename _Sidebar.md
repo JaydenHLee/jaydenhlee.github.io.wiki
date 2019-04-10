@@ -1,4 +1,4 @@
-[C++ Programming]
+## Programming C++
 * Class
 * Data Structure
 ## String
