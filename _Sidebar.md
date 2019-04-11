@@ -4,5 +4,7 @@
 * STL
 * Data Structure
 * Parallel processing
+* CUDA
 ## Computer Vision
 ## Deep Learning
+## ROS
