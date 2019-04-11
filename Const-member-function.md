@@ -16,7 +16,7 @@ int GetAge() const;
 
 int GetAge()
 {
-   return nAge++; // Error
+   return nAge++; // Error: method is const, so the member shouldn't be modified
 }
 ```
 
