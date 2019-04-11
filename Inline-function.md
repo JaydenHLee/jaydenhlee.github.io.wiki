@@ -20,12 +20,13 @@ swap(&x, &y);
 becomes
 
 ```
-int temp = *x;
-*x = *y;
-*y = temp;
+int temp = x;
+x = y;
+y = temp;
 ```
 
 Pros
+
 Reduce overhead by function call
 
 Cons
