@@ -1,5 +1,5 @@
 ## Programming C++
-* [Variable](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/test-page-1)
+* [Variable type](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Variable-type)
 * Class
 * STL
 * Data Structure
