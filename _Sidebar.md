@@ -2,6 +2,7 @@
 * [Variable type](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Variable-type)
 * [Prefix & Postfix](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Prefix-and-Postfix)
 * [Inline function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Inline-function)
+* [const member function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Const-member-function)
 * Class
 * STL
 * Data Structure
