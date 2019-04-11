@@ -20,3 +20,38 @@ int GetAge()
 }
 ```
 
+Using "mutable" keyword enables modifying variable.
+
+```
+class MyClass
+{
+private:
+   mutable int m_cache;
+...
+};
+```
+
+Using pointer variable also enables modification.
+
+```
+struct CacheData
+{
+  int cache;
+};
+
+class MyClass
+{
+  private:
+    CacheData * m_pCache;
+  public:
+    MyClass();
+    ~MyClass();
+    int GetData() const;
+};
+
+int MyClass::GetData() const
+{
+  m_pCache->cache = 10; // OK
+  return m_pCache->cache;
+}
+```
