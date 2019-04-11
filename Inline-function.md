@@ -1,3 +1,31 @@
 https://en.m.wikipedia.org/wiki/Inline_function
 
-Inline
+Insert function code at the address of each function call.
+
+```
+static inline void swap(int *m, int *n)
+{
+  int temp = *m;
+  *m = *n;
+  *n = temp;
+}
+```
+Then a swap function call
+```
+
+```
+swap(&x, &y);
+```
+
+becomes
+
+```
+int temp = *x;
+*x = *y;
+*y = temp;
+```
+
+Pros
+Reduce overhead by function call
+
+Cons
