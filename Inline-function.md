@@ -32,3 +32,5 @@ Reduce overhead by function call
 Enables more complex implementation whereas Macro function(#define) is not
 
 Cons
+
+Compiler may ignore inline function if it seems unnessesary
