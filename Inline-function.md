@@ -10,8 +10,8 @@ static inline void swap(int *m, int *n)
   *n = temp;
 }
 ```
+
 Then a swap function call
-```
 
 ```
 swap(&x, &y);
