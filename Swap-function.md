@@ -33,7 +33,7 @@ void swap(&x, &y)
 
 # Swap without additional variable
 ```
-x = x + y;
-y = x - y;
-x = x - y;
+x = x + y; // x = 15
+y = x - y; // y = 15 - 10 = 5
+x = x - y; // x = 15 - 5 = 10
 ```
