@@ -4,6 +4,7 @@
 * [Inline function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Inline-function)
 * [const member function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Const-member-function)
 * [swap function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Swap-function)
+* [Overload vs Override](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/overload-vs-override)
 * Class
 * STL
 * Data Structure
