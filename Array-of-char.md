@@ -16,3 +16,12 @@ char buf2[80];
 cin.get(buf2, 79);
 // input:Hello World
 // buf2: Hello World
+```
+
+# copying method
+
+```
+#include<string.h>
+strcpy(char dst[], char src[]);
+strncpy(char dst[], char src[], int length);
+```
