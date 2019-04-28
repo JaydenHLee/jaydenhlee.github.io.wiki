@@ -3,6 +3,7 @@ For example, a monkey is a kind of mammal. A lion is also a kind of mammal. As t
 ```
 class mammal
 {
+public:
  mammal();  // constructor
  ~mammal(); // destructor
 
@@ -19,6 +20,7 @@ class mammal
 
 class monkey : public mammal
 {
+public:
  monkey();  // constructor
  ~monkey(); // destructor
 
@@ -27,6 +29,7 @@ class monkey : public mammal
 
 class lion : public mammal
 {
+public:
  lion();  // constructor
  ~lion(); // destructor
 
