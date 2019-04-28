@@ -3,6 +3,9 @@ For example, a monkey is a kind of mammal. A lion is also a kind of mammal. As t
 ```
 class mammal
 {
+ mammal();  // constructor
+ ~mammal(); // destructor
+
  unsigned int nVolumnBrain;
  unsigned int nVolumnHeart;
  unsignrd int nAge;
@@ -16,11 +19,17 @@ class mammal
 
 class monkey : public mammal
 {
+ monkey();  // constructor
+ ~monkey(); // destructor
+
  void PillBanana();
 }
 
 class lion : public mammal
 {
+ lion();  // constructor
+ ~lion(); // destructor
+
  void Hunt();
 }
 ```
