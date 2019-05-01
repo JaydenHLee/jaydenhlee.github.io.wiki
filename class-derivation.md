@@ -47,8 +47,34 @@ public:
 </tr>
 <tr>
 <td rowspan=3> public </td>
+<td> public </td>
+<td> public </td>
+</tr>
+<tr>
+<td> private </td>
+<td> access denied </td>
+</tr>
+<tr>
+<td> protected </td>
+<td> protected </td>
+</tr>
+<tr>
+<td rowspan=3> private </td>
+<td> public </td>
+<td> private </td>
+</tr>
+<tr>
+<td> private </td>
+<td> access denied </td>
+</tr>
+<tr>
+<td> protected </td>
+<td> private </td>
+</tr>
+<tr>
+<td rowspan=3> protected </td>
 <td> public  </td>
-<td> public  </td>
+<td> protected </td>
 </tr>
 <tr>
 <td> private </td>
