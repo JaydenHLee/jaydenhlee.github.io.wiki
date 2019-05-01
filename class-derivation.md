@@ -36,3 +36,10 @@ public:
  void Hunt();
 }
 ```
+
+# Public vs Private vs Protected
+
+| Access modifier | Base class | Derived class |
+| public | public | public |
+| public | private | access denied |
+| public | protected | protected  |
