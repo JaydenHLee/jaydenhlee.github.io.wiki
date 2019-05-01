@@ -39,15 +39,23 @@ public:
 
 # Public vs Private vs Protected
 
-| Access modifier | Base class | Derived class |
-| ---- | ---- | ---- |
-|/3. public | public | public |
-| private | access denied |
-| protected | protected  |
-
 <table>
 <tr>
-<td> adf </td>
-<td> sfad </td>
+<td> Access modifier </td>
+<td> Base class </td>
+<td> Derived class </td>
+</tr>
+<tr>
+<td rowspan=3> public </td>
+<td> public  </td>
+<td> public  </td>
+</tr>
+<tr>
+<td> private </td>
+<td> access denied </td>
+</tr>
+<tr>
+<td> protected </td>
+<td> protected </td>
 </tr>
 </table>
