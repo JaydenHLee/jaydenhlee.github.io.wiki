@@ -6,7 +6,7 @@
 * [Swap function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Swap-function)
 * [Overload vs Override](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/overload-vs-override)
 * [Public vs Private vs Protected](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/public-vs-private-vs-protected)
-* Class
+* [Class derivation](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/class-derivation)
 * STL
 * Data Structure
 * Parallel processing
