@@ -44,3 +44,8 @@ public:
 |/3. public | public | public |
 | private | access denied |
 | protected | protected  |
+
+
+|/3. spans 3 rows | row a |
+| row b |
+| row c |
