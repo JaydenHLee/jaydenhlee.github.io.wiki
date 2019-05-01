@@ -41,6 +41,6 @@ public:
 
 | Access modifier | Base class | Derived class |
 | ---- | ---- | ---- |
-| public | public | public |
-| public | private | access denied |
-| public | protected | protected  |
+|/3. public | public | public |
+| private | access denied |
+| protected | protected  |
