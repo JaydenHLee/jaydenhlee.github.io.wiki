@@ -85,3 +85,48 @@ public:
 <td> protected </td>
 </tr>
 </table>
+
+Public members in base class are accessed in the derived class. But private members in base class are denied to access. When class is derived by using "protected", public members become protected.
+
+```
+class Base {
+private:
+ int a;
+public:
+ int b;
+protected:
+ int c;
+};
+
+class Derived_1 : public Base {
+public:
+ Derived_1(int a_, int b_, int c_) {
+    a = a_; // error - private
+    b = b_;
+    c = c_;
+ }
+};
+
+class Derived_2 : protected Base {
+public:
+ Derived_2(int a_, int b_, int c_) {
+    a = a_; // error - access to private member
+    b = b_;
+    c = c_;
+ }
+};
+
+int main() {
+ Derived_1 A = Derived_1(1,2,3);
+ A.a; // error - access to private member
+ A.b; // OK - public
+ A.c; // error - access to protected member
+
+ Derived_2 B = Derived_2(1,2,3);
+ B.a; // error - access to private member
+ B.b; // error - access to protected member
+ B.c; // error - access to protected member
+ 
+ return 0;
+}
+```
