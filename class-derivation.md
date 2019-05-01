@@ -46,6 +46,8 @@ public:
 | protected | protected  |
 
 
+| Access modifier | Base class | Derived class |
+| ---- | ---- | ---- |
 |/3. spans 3 rows | row a |
 | row b |
 | row c |
