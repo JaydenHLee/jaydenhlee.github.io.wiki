@@ -1,5 +1,6 @@
 ## C++ Programming
 * [Variable type](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Variable-type)
+* [Array of char](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Array-of-char)
 * [Prefix & Postfix](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Prefix-and-Postfix)
 * [Inline function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Inline-function)
 * [Const member function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Const-member-function)
