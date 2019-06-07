@@ -1,4 +1,5 @@
 Dijkstra algorithm is the one of the popular algorithms to shortest path problem.
+Final result will have all the shortest length to each node.
 
 Procedure:
 1. Make dist array and initialize with INF of -1.
