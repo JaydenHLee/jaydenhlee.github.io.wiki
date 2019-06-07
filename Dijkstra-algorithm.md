@@ -10,3 +10,14 @@ For E edges,
 All edges are checked: O(E)
 Each edge inserted into priority queue O(E) is inserted and deleted O(logE) -> O(ElogE)
 Overall complexity: O(E+ElogE) = O(ElogE)
+
+1. Make dist array and initialize with INF of -1.
+```
+static final int INF = 100000000;
+
+static int[][] arr = {
+    {0, 2, 5, 1, INF, INF},
+    {2, 0, 3, 2, ...},
+    ...
+};
+```
