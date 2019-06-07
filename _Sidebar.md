@@ -15,8 +15,8 @@
 * Queue and Stack
 * Tree
 * [Dijkstra's algorithm](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Dijkstra's-algorithm)
-* A*
+* [A* search algorithm](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/A*-search-algorithm)
 ## Computer Vision
 ## Deep Learning
-* [Machine learning terms](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Machine-learning-terms-(Korean))
+* [Machine learning terms(Korean)](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Machine-learning-terms-(Korean))
 ## ROS
