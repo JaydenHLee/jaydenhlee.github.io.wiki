@@ -14,6 +14,7 @@
 ## Data Structure and Algorithm
 * Queue and Stack
 * Tree
+* [Dijkstra's algorithm](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Dijkstra's-algorithm)
 * A*
 ## Computer Vision
 ## Deep Learning
