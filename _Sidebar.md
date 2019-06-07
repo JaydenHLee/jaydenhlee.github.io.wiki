@@ -11,8 +11,9 @@
 * Parallel processing
 * CUDA
 ## Data Structure and Algorithm
-* [Queue and Stack]
-* [A*]
+* Queue and Stack
+* Tree
+* A*
 ## Computer Vision
 ## Deep Learning
 ## ROS
