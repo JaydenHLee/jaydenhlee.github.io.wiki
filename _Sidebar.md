@@ -1,4 +1,4 @@
-## Programming C++
+## C++ Programming
 * [Variable type](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Variable-type)
 * [Prefix & Postfix](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Prefix-and-Postfix)
 * [Inline function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Inline-function)
@@ -8,9 +8,11 @@
 * [Public vs Private vs Protected](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/public-vs-private-vs-protected)
 * [Class derivation](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/class-derivation)
 * STL
-* Data Structure
 * Parallel processing
 * CUDA
+## Data Structure and Algorithm
+* [Queue and Stack]
+* [A*]
 ## Computer Vision
 ## Deep Learning
 ## ROS
