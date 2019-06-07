@@ -34,7 +34,8 @@ int main()
 }
 ```
 
-Result:
+Result
+```
 Mammal moves one step
 Woof!
-
+```
