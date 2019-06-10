@@ -10,6 +10,7 @@
 * [Class derivation](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/class-derivation)
 * [Multi Thread Sync](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Multi-Thread-Synchronization)
 * [Virtual method](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Virtual-method)
+* [Abstract class and pure virtual function](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Abstract-class-and-pure-virtual-function)
 * [Header guard](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Header-Guard)
 * STL
 * CUDA
