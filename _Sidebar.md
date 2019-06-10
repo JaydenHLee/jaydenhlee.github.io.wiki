@@ -20,4 +20,5 @@
 ## Computer Vision
 ## Deep Learning
 * [Machine learning terms(Korean)](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Machine-learning-terms-(Korean))
+* [Dropout](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Dropout)
 ## ROS
