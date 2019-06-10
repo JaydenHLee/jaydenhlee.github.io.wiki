@@ -16,4 +16,7 @@ class Myclass {
 public:
  virtual void Print() const = 0; // pure virtual function
  virtual ~Myclass{}; // virtual destructor - This will call another destructors in derived class
+
+...
+}
 ```
