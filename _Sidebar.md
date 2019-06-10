@@ -9,6 +9,7 @@
 * [Public vs Private vs Protected](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/public-vs-private-vs-protected)
 * [Class derivation](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/class-derivation)
 * [Multi Thread Sync](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Multi-Thread-Synchronization)
+* [Virtual method](https://github.com/JaydenHLee/jaydenhlee.github.io/wiki/Virtual-method)
 * STL
 * CUDA
 ## Data Structure and Algorithm
