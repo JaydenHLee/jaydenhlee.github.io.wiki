@@ -39,3 +39,11 @@ Result
 Mammal moves one step
 Woof!
 ```
+
+Pure Virtual Function(Method)
+
+A virtual function becomes pure virtual function by initializing the function as zero.
+
+```
+virtual void Draw()=0;
+```
