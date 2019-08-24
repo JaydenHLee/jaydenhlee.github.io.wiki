@@ -47,3 +47,8 @@ A virtual function becomes pure virtual function by initializing the function as
 ```
 virtual void Draw()=0;
 ```
+
+Putting pure virtual functions implies as follows.
+
+1. Do not make object for this class, but derive classed only
+2. Use pure virtual functions by overriding
