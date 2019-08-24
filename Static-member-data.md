@@ -7,4 +7,13 @@ class Cat
 {
 public:
   Cat() {HowManyCats++;}
+  virtual ~Cat() {HowManyCats--;}
+  static int HowManyCats;
+  ...
+}
+
+// initialize
+int Cat::HowManyCats = 0;
+
+...
 ```
